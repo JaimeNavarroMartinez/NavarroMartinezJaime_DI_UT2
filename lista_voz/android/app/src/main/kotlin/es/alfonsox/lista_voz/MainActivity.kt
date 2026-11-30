@@ -1,0 +1,5 @@
+package es.alfonsox.lista_voz
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
