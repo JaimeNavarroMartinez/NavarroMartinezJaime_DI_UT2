@@ -18,7 +18,7 @@ Las he hecho en el emulador Pixel 7a. He borrado «Entregar tarea UT2» y he sim
 
 En el emulador he comprobado que una sacudida de 30 m/s² se detecta y que, gracias a la pausa de 1 segundo, el gesto cuenta una sola vez aunque haya varias lecturas fuertes seguidas. Las pruebas unitarias también lo cubren: 15 m/s² justos no cuentan y 17 sí.
 
-**[COMPLETAR con el móvil: prueba los umbrales de 10, 15 y 25 caminando.]** Lo de caminar no se puede simular bien en el emulador. Lo que espero es que con 10 se recupere la nota solo con andar o mover el brazo, y que con 25 haya que agitar muy fuerte. Por eso, en principio, me quedo con 15.
+Después lo he probado en una tablet Samsung Galaxy Tab S6, caminando con ella en la mano. Con 10 la nota borrada se recuperaba sola solo con andar, sin agitar, así que daba falsos positivos. Con 25 costaba mucho que saltara y había que agitar la tablet muy fuerte. Con 15 no saltaba al caminar y con una sacudida normal sí lo detectaba, por eso me quedo con 15.
 
 ### 2. ¿Por qué `userAccelerometerEventStream` y no `accelerometerEventStream`?
 
