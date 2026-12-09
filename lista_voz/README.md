@@ -18,7 +18,7 @@ Las capturas son del emulador Pixel 7a (Android 17). En la primera he usado los 
 
 `speech_to_text` no reconoce la voz por sí mismo, usa el servicio de reconocimiento de Android. En el emulador he mirado con adb cuál es y el servicio por defecto es el de Google (`com.google.android.tts`). Además está instalado Android System Intelligence (`com.google.android.as`), que es el que hace el reconocimiento en el propio móvil. O sea, el sistema puede reconocer sin conexión si tiene descargado el paquete de español. Si no lo tiene, manda el audio a los servidores de Google.
 
-**[COMPLETAR con el móvil: prueba a decir «añade» con el modo avión y apunta si sigue funcionando o si deja de reconocer.]** En el ordenador de clase no lo he podido probar hablando porque no tiene micrófono, solo la salida de audio del monitor.
+Después lo he probado en una tablet Samsung Galaxy Tab S6. Con conexión funcionan todas las órdenes, también dentro de una frase como «por favor añade uno». Luego he puesto el modo avión y ha seguido reconociendo «añade» igual que con conexión, así que en esta tablet el reconocimiento se hace en el propio dispositivo. En el ordenador de clase no lo pude probar hablando porque no tiene micrófono.
 
 - **Privacidad:** si va al servidor, mi voz sale del móvil y la procesa Google. En el dispositivo no sale de él.
 - **Coste:** a mí no me cuesta nada en ninguno de los dos casos, pero en servidor gasta datos móviles.
